@@ -1,0 +1,6 @@
+{
+  "name": "Nirnay AI",
+  "description": "Autonomous multi-agent decision intelligence and execution platform transforming complex organizational problems into evidence-supported decisions, risk assessments, implementation plans, and actionable tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
